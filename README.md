@@ -97,6 +97,8 @@ doi = {10.20169/j.issn.2095-2163.240703}
 https://github.com/MischiefGhostOgre/HyperSegUNet/
 ```
 我们后续的工作将研究配准而不是分割（个人觉得分割真的已经接近完蛋了...）。
+考虑到即使最简单的配准网络VoxelMorph通常训练10-20小时，AI agent无法这么久工作，工作了也是浪费Token。配准目前还是挺安全的。。。
+未来不知道啥情况。。。
 
 已刊登（已开源）
 
